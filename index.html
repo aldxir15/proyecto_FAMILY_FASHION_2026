@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Fashion Store</title>
+<link rel="stylesheet" href="estilos.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar" id="topbar">
+  <div class="topbar-content">
+    <span>🚚 ENVÍOS GRATIS EN COMPRAS MAYORES A S/150</span>
+    <span class="separador">|</span>
+    <span>🔥 HASTA 50% DE DESCUENTO</span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="logo">
+    <i class="fa-solid fa-shirt"></i>
+    FAMILY FASHION
+  </div>
+
+  <nav id="nav">
+    <a href="#hero" class="nav-link">Inicio</a>
+    <a href="#categorias" class="nav-link">Categorías</a>
+    <a href="#productos" class="nav-link">Productos</a>
+    <a href="#testimonios" class="nav-link">Testimonios</a>
+    <a href="#contacto" class="nav-link">Contacto</a>
+  </nav>
+
+  <div class="acciones">
+    <div class="buscar" id="buscarToggle">
+      <input type="text" placeholder="Buscar productos..." id="searchInput">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+    <div class="carrito" id="carritoIcon">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span id="cartCount">0</span>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+<!-- CARRITO FLOTANTE -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>Carrito de Compras</h3>
+    <i class="fa-solid fa-xmark" id="closeCart"></i>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Tu carrito está vacío</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total:</span>
+      <span id="cartTotal">S/0.00</span>
+    </div>
+    <button class="btn-pagar">Pagar ahora</button>
+  </div>
+</div>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-text reveal">
+    <span class="etiqueta">NUEVA COLECCIÓN 2026</span>
+    <h1>Moda para toda <br>la <span class="typed-text"></span><span class="cursor">|</span></h1>
+    <p>Descubre prendas modernas, cómodas y accesibles para niños, mujeres y hombres.</p>
+    <button class="btn-hero">Comprar ahora <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+  <div class="hero-img reveal">
+    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Familia con estilo">
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="beneficios" id="beneficios">
+  <div class="beneficio reveal">
+    <div class="icono-wrapper">
+      <i class="fa-solid fa-truck-fast"></i>
+    </div>
+    <h3>Envíos rápidos</h3>
+    <p>Entrega a todo el país en 24-48h.</p>
+  </div>
+  <div class="beneficio reveal">
+    <div class="icono-wrapper">
+      <i class="fa-solid fa-percent"></i>
+    </div>
+    <h3>Grandes ofertas</h3>
+    <p>Descuentos permanentes hasta 50%.</p>
+  </div>
+  <div class="beneficio reveal">
+    <div class="icono-wrapper">
+      <i class="fa-solid fa-credit-card"></i>
+    </div>
+    <h3>Pago seguro</h3>
+    <p>100% protegido con encriptación SSL.</p>
+  </div>
+  <div class="beneficio reveal">
+    <div class="icono-wrapper">
+      <i class="fa-solid fa-headset"></i>
+    </div>
+    <h3>Soporte 24/7</h3>
+    <p>Atención al cliente todo el día.</p>
+  </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section class="categorias" id="categorias">
+  <h2 class="reveal">Nuestras Categorías</h2>
+  <div class="contenedor-categorias">
+    <div class="categoria reveal">
+      <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600&q=80" alt="Moda Infantil" loading="lazy">
+      <div class="overlay">
+        <h3>👶 Moda Infantil</h3>
+        <button>Ver colección →</button>
+      </div>
+    </div>
+    <div class="categoria reveal">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80" alt="Moda Mujer" loading="lazy">
+      <div class="overlay">
+        <h3>👩 Moda Mujer</h3>
+        <button>Ver colección →</button>
+      </div>
+    </div>
+    <div class="categoria reveal">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&q=80" alt="Moda Hombre" loading="lazy">
+      <div class="overlay">
+        <h3>👔 Moda Hombre</h3>
+        <button>Ver colección →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="banner-promocion reveal">
+  <div class="banner-content">
+    <span class="banner-tag">OFERTA ESPECIAL</span>
+    <h2>HASTA <span class="highlight">50% OFF</span></h2>
+    <p>Aprovecha nuestras promociones especiales de temporada. ¡No te lo pierdas!</p>
+    <button>Comprar ahora <i class="fa-solid fa-bolt"></i></button>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="productos" id="productos">
+  <h2 class="reveal">Productos Destacados</h2>
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<!-- ESTADISTICAS -->
+<section class="mas-vendidos" id="stats">
+  <h2 class="reveal">Números que Hablan</h2>
+  <div class="estadisticas">
+    <div class="stat-item reveal">
+      <i class="fa-solid fa-users"></i>
+      <h1><span class="counter" data-target="10000">0</span>+</h1>
+      <p>Clientes Felices</p>
+    </div>
+    <div class="stat-item reveal">
+      <i class="fa-solid fa-box"></i>
+      <h1><span class="counter" data-target="500">0</span>+</h1>
+      <p>Productos Vendidos</p>
+    </div>
+    <div class="stat-item reveal">
+      <i class="fa-solid fa-star"></i>
+      <h1><span class="counter" data-target="98">0</span>%</h1>
+      <p>Satisfacción</p>
+    </div>
+    <div class="stat-item reveal">
+      <i class="fa-solid fa-clock"></i>
+      <h1><span class="counter" data-target="247">0</span></h1>
+      <p>Soporte 24/7</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios" id="testimonios">
+  <h2 class="reveal">Opiniones de Clientes</h2>
+  <div class="testimonial-slider">
+    <div class="reviews" id="reviewsContainer"></div>
+    <div class="slider-controls">
+      <button class="slider-btn" id="prevReview"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button class="slider-btn" id="nextReview"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter reveal">
+  <div class="newsletter-content">
+    <h2>Recibe ofertas exclusivas</h2>
+    <p>Suscríbete y recibe <strong>15% de descuento</strong> en tu primera compra.</p>
+    <form class="formulario" id="newsletterForm">
+      <div class="input-group">
+        <input type="email" placeholder="Ingresa tu correo electrónico" required>
+        <button type="submit">Suscribirme <i class="fa-solid fa-paper-plane"></i></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto">
+  <div class="footer-grid">
+    <div class="footer-brand reveal">
+      <h3><i class="fa-solid fa-shirt"></i> FAMILY FASHION</h3>
+      <p>Moda para toda la familia con los mejores precios y calidad.</p>
+      <div class="redes">
+        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="reveal">
+      <h3>Categorías</h3>
+      <p><a href="#">Moda Infantil</a></p>
+      <p><a href="#">Moda Mujer</a></p>
+      <p><a href="#">Moda Hombre</a></p>
+      <p><a href="#">Accesorios</a></p>
+    </div>
+    <div class="reveal">
+      <h3>Contacto</h3>
+      <p><i class="fa-solid fa-phone"></i> +51 999 999 999</p>
+      <p><i class="fa-solid fa-envelope"></i> ventas@familyfashion.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Lima, Perú</p>
+    </div>
+    <div class="reveal">
+      <h3>Horario</h3>
+      <p>Lun - Vie: 9:00 - 20:00</p>
+      <p>Sáb: 10:00 - 18:00</p>
+      <p>Dom: Cerrado</p>
+    </div>
+  </div>
+  <hr>
+  <p class="copy">&copy; 2026 Family Fashion Store. Todos los derechos reservados.</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" class="back-to-top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
